@@ -1,0 +1,44 @@
+name: Orkas
+slug: orkas
+url: https://orkas.ai/claude-code-opencode-cline-orchestration/?source=gh_brethof_ai
+repository: https://github.com/Orkas-AI/Orkas
+llms_txt: https://orkas.ai/llms.txt
+llms_full_txt: https://orkas.ai/llms-full.txt
+llms_txt_status: published
+
+category: coding-agents
+subcategory: coding-agent-orchestrator
+
+tagline: MIT-licensed desktop workspace for coordinating separately installed coding agents on macOS and Windows.
+
+description: |
+  Orkas connects coding CLIs such as Claude Code, Codex and OpenCode to a
+  desktop project on macOS or Windows. After installing and signing in to
+  the CLI independently, use Connect a coding agent on the AI Team page
+  and select the connected agent for a task ([desktop guide](https://orkas.ai/docs/?source=gh_brethof_ai)).
+
+  In a multi-step repository task, Commander can delegate work to separate
+  coding-agent sessions and collect their outputs for review. When tasks
+  should avoid editing the same files, assign agents separate working
+  folders. Agents that share a folder can modify the same files
+  ([orchestration guide](https://orkas.ai/claude-code-opencode-cline-orchestration/?source=gh_brethof_ai)).
+
+  The core desktop app is MIT-licensed and free to download. Connected
+  agents use the model access configured for those agents. Optional
+  Orkas-managed model usage and services can incur charges
+  ([pricing](https://orkas.ai/pricing/?source=gh_brethof_ai)).
+
+features:
+  - Commander plans tasks and delegates selected work to connected coding agents
+  - Support for local Claude Code, Codex and OpenCode sessions
+  - Per-agent working folders within a desktop project
+
+use_cases:
+  - Assign a repository change and a separate review to different coding-agent sessions
+  - Keep coding tasks and their outputs together in a desktop project
+
+license: open-source
+deployment: local
+platforms: [macos, windows]
+tags: [orchestrator, coding-agent, desktop-app, open-source]
+added: '2026-11-30'
