@@ -3,7 +3,7 @@ slug: mixdog
 url: https://mixdog.ai
 repository: https://github.com/tribgames/mixdog
 llms_txt: https://mixdog.ai/llms.txt
-llms_txt_status: missing
+llms_txt_status: published
 
 category: coding-agents
 subcategory: ai-native-coding-app
