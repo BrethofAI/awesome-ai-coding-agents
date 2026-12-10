@@ -1,0 +1,36 @@
+name: ProPR
+slug: propr
+url: https://propr.dev/
+repository: https://github.com/integry/propr
+category: coding-agents
+subcategory: coding-agent-orchestrator
+tagline: Self-hosted agent orchestration that turns labeled GitHub issues into pull requests.
+description: |
+  ProPR runs coding agents in parallel with a separate Docker container and
+  Git worktree per task. It opens pull requests from labeled GitHub issues
+  and supports configurable review-and-fix workflows. A web dashboard shows
+  active runs, and GitHub comments can request follow-up changes. See the
+  [repository](https://github.com/integry/propr) for the Apache-2.0 core.
+
+  For UI work, ProPR can attach screenshots or videos to generated pull
+  requests. [This public PR](https://github.com/integry/propr/pull/2952)
+  shows a before-and-after screenshot from a real run. The
+  [pricing page](https://propr.dev/pricing/) describes the self-hosted core
+  and the optional ProPR Connect service.
+features:
+  - Parallel agent runs with a Docker container and Git worktree per task
+  - GitHub issue labels trigger implementation and PR creation
+  - Configurable review-and-fix loops and PR comment follow-ups
+  - Web dashboard for active runs
+  - Optional visual previews on PRs
+use_cases:
+  - Turning a GitHub issue backlog into reviewable pull requests
+  - Running multiple coding agents on self-hosted infrastructure
+  - Reviewing interface changes with screenshots alongside the diff
+license: open-source
+deployment: self-hosted
+platforms: [linux]
+tags: [orchestrator, coding-agent, github, worktrees, code-review, open-source]
+maintainer: integry
+added: '2026-12-10'
+verified: '2026-12-10'
