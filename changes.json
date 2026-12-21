@@ -1,90 +1,66 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "since": true,
  "changes": [
   {
-   "slug": "agent-qa",
-   "name": "agent-qa",
+   "slug": "cline",
+   "name": "Cline",
    "kind": "release",
-   "detail": "v0.3.14 → v0.3.15 (2026-12-07)"
+   "detail": "v4.1.28 → v4.1.30 (2026-12-16)"
   },
   {
    "slug": "codex-cli",
    "name": "OpenAI Codex CLI",
    "kind": "release",
-   "detail": "rust-v0.174.0 → rust-v0.177.4 (2026-12-12)"
+   "detail": "rust-v0.177.4 → rust-v0.179.0 (2026-12-17)"
   },
   {
    "slug": "gemini-cli",
    "name": "Gemini CLI",
    "kind": "release",
-   "detail": "v0.72.0 → v0.73.0 (2026-12-08)"
+   "detail": "v0.73.0 → v0.74.1 (2026-12-17)"
   },
   {
    "slug": "goose",
    "name": "goose",
    "kind": "release",
-   "detail": "v1.62.0 → v1.63.0 (2026-12-10)"
+   "detail": "v1.63.0 → v1.64.0 (2026-12-17)"
   },
   {
-   "slug": "minimax-code",
-   "name": "MiniMax Code",
+   "slug": "kilo-code",
+   "name": "Kilo Code",
    "kind": "release",
-   "detail": "v0.7.2 → v0.8.5 (2026-12-07)"
+   "detail": "v7.8.40 → v7.10.0 (2026-12-18)"
   },
   {
    "slug": "mixdog",
    "name": "Mixdog",
    "kind": "release",
-   "detail": "v1.5.3 → v1.5.5 (2026-12-09)"
-  },
-  {
-   "slug": "open-interpreter",
-   "name": "Open Interpreter",
-   "kind": "release",
-   "detail": "rust-v0.0.70 → rust-v0.0.71 (2026-12-07)"
+   "detail": "v1.5.5 → v1.5.8 (2026-12-20)"
   },
   {
    "slug": "opencode",
    "name": "OpenCode",
    "kind": "release",
-   "detail": "v2.4.5 → v2.5.1 (2026-12-09)"
+   "detail": "v2.5.1 → v2.6.6 (2026-12-20)"
   },
   {
    "slug": "orbi",
    "name": "Orbi",
    "kind": "release",
-   "detail": "v0.7.80 → v0.7.90 (2026-12-10)"
-  },
-  {
-   "slug": "pi",
-   "name": "Pi",
-   "kind": "release",
-   "detail": "v1.8.0 → v1.10.0 (2026-12-11)"
+   "detail": "v0.7.90 → v0.7.93 (2026-12-18)"
   },
   {
    "slug": "qwen-code",
    "name": "Qwen Code",
    "kind": "release",
-   "detail": "v0.29.5 → v0.30.0 (2026-12-13)"
+   "detail": "v0.30.0 → v0.30.9 (2026-12-20)"
   },
   {
    "slug": "reliant",
    "name": "Reliant",
    "kind": "release",
-   "detail": "v1.53.14 → v1.57.0 (2026-12-12)"
-  },
-  {
-   "slug": "tale",
-   "name": "Tale",
-   "kind": "release",
-   "detail": "v0.5.113 → v0.5.114 (2026-12-13)"
-  },
-  {
-   "slug": "yylo",
-   "name": "YYLO",
-   "kind": "release",
-   "detail": "v0.2.16 → v0.2.17 (2026-12-09)"
+   "detail": "v1.57.0 → v1.73.0 (2026-12-20)"
   }
  ]
 }
