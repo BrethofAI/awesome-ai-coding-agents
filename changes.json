@@ -1,66 +1,66 @@
 {
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "since": true,
  "changes": [
-  {
-   "slug": "cline",
-   "name": "Cline",
-   "kind": "release",
-   "detail": "v4.1.28 → v4.1.30 (2026-12-16)"
-  },
   {
    "slug": "codex-cli",
    "name": "OpenAI Codex CLI",
    "kind": "release",
-   "detail": "rust-v0.177.4 → rust-v0.179.0 (2026-12-17)"
-  },
-  {
-   "slug": "gemini-cli",
-   "name": "Gemini CLI",
-   "kind": "release",
-   "detail": "v0.73.0 → v0.74.1 (2026-12-17)"
-  },
-  {
-   "slug": "goose",
-   "name": "goose",
-   "kind": "release",
-   "detail": "v1.63.0 → v1.64.0 (2026-12-17)"
+   "detail": "rust-v0.179.0 → rust-v0.180.0 (2026-12-23)"
   },
   {
    "slug": "kilo-code",
    "name": "Kilo Code",
    "kind": "release",
-   "detail": "v7.8.40 → v7.10.0 (2026-12-18)"
+   "detail": "v7.10.0 → v7.11.3 (2026-12-23)"
   },
   {
    "slug": "mixdog",
    "name": "Mixdog",
    "kind": "release",
-   "detail": "v1.5.5 → v1.5.8 (2026-12-20)"
+   "detail": "v1.5.8 → v1.5.9 (2026-12-24)"
   },
   {
    "slug": "opencode",
    "name": "OpenCode",
    "kind": "release",
-   "detail": "v2.5.1 → v2.6.6 (2026-12-20)"
+   "detail": "v2.6.6 → v2.6.7 (2026-12-22)"
   },
   {
    "slug": "orbi",
    "name": "Orbi",
    "kind": "release",
-   "detail": "v0.7.90 → v0.7.93 (2026-12-18)"
+   "detail": "v0.7.93 → v0.7.95 (2026-12-25)"
+  },
+  {
+   "slug": "pi",
+   "name": "Pi",
+   "kind": "release",
+   "detail": "v1.10.0 → v1.12.0 (2026-12-25)"
   },
   {
    "slug": "qwen-code",
    "name": "Qwen Code",
    "kind": "release",
-   "detail": "v0.30.0 → v0.30.9 (2026-12-20)"
+   "detail": "v0.30.9 → v0.32.0 (2026-12-26)"
   },
   {
    "slug": "reliant",
    "name": "Reliant",
    "kind": "release",
-   "detail": "v1.57.0 → v1.73.0 (2026-12-20)"
+   "detail": "v1.73.0 → v1.93.0 (2026-12-26)"
+  },
+  {
+   "slug": "tale",
+   "name": "Tale",
+   "kind": "release",
+   "detail": "v0.5.114 → v0.5.115 (2026-12-24)"
+  },
+  {
+   "slug": "yylo",
+   "name": "YYLO",
+   "kind": "release",
+   "detail": "v0.2.17 → v0.4.3 (2026-12-28)"
   }
  ]
 }
