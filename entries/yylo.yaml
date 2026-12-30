@@ -3,7 +3,7 @@ slug: yylo
 url: https://yylo.dev
 repository: https://github.com/yylo-dev/yylo
 llms_txt: https://yylo.dev/llms.txt
-llms_txt_status: missing
+llms_txt_status: published
 
 category: coding-agents
 subcategory: coding-agent-orchestrator
