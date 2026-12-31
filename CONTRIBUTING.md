@@ -1,13 +1,13 @@
 # Contributing
 
-A tool is here because we would tell a friend to look at it, and for no
+A tool is here because it is the best of the best at its job, and for no
 other reason. We leave out what is merely fine, and we take out what has been
 overtaken. Nobody can pay for a place.
 
 ## Suggest a tool
 
 You use something great that is missing? Open an issue with its link and tell
-us what makes it a must-see. Corrections to an existing entry are welcome as
+us what makes it better than the ones here. Corrections to an existing entry are welcome as
 an issue or a pull request.
 
 **You made the tool?** This list is our own choice, so we don't take

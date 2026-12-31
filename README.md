@@ -1017,12 +1017,12 @@ under MIT.
 
 ## Contributing
 
-A tool is here because we would tell a friend to look at it, and for no
+A tool is here because it is the best of the best at its job, and for no
 other reason. We leave out what is merely fine, and we take out what has been
 overtaken. Nobody can pay for a place.
 
 **You use something great that is missing?** Open an issue with its link and
-tell us what makes it a must-see. Mistakes and dead
+tell us what makes it better than the ones here. Mistakes and dead
 links are welcome as issues too. How entries are written stands in
 [CONTRIBUTING.md](./CONTRIBUTING.md).
 
