@@ -1,5 +1,7 @@
 name: OpenCode
 slug: opencode
+rank: 4
+verdict: "The best open-source agent for switching between models and providers. It allows everything by default and has no sandbox."
 url: https://opencode.ai
 repository: https://github.com/anomalyco/opencode
 llms_txt: https://opencode.ai/v2/llms.txt

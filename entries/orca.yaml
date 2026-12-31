@@ -1,5 +1,7 @@
 name: Orca
 slug: orca
+rank: 1
+verdict: "The best way to run many agents at once if you like the terminal: the widest choice of agents, one git worktree per task."
 url: https://orca.dev
 repository: https://github.com/stablyai/orca
 llms_txt: null

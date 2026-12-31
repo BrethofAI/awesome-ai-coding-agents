@@ -1,5 +1,7 @@
 name: GitHub Copilot
 slug: github-copilot
+rank: 7
+verdict: "The best choice inside a company that lives in GitHub. It leads Terminal-Bench 4.1 with Copilot Fusion, yet experienced users rate it lowest of the big ones: try it before you pay for a team."
 url: https://github.com/features/copilot
 repository: null
 llms_txt: https://docs.github.com/llms.txt

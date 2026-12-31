@@ -1,30 +1,16 @@
 # awesome-ai-coding-agents
 
-> Curated comparison of AI coding assistants. Source:
+> The best AI coding agents, best first. Source:
 > https://github.com/BrethofAI/awesome-ai-coding-agents
 
 ## Tools
 
-- [Amp](https://ampcode.com): Multi-model coding agent from Amp Inc. (spun out of Sourcegraph) — terminal CLI, web and Mac/iOS apps, with remote "orbs" that keep working after you close the laptop.
-- [Antigravity CLI (Google Antigravity)](https://antigravity.google): Google's `agy` terminal agent — part of Google Antigravity (desktop app, IDE, editor extensions on one harness) and the successor to Gemini CLI for free and Google AI Pro/Ultra users.
-- [Claude Code](https://claude.com/product/claude-code): Anthropic's terminal-first agentic coding assistant with deep tool use and codebase awareness.
-- [Claude Desktop](https://claude.com/download): Anthropic's desktop app (macOS, Windows, Linux beta) combining chat, Cowork agentic tasks and Claude Code, extensible via MCP, skills and plugins.
-- [Crush](https://crush.charm.land): Charm's terminal coding agent — any model, language-server context and a polished interface; source-available, not open source.
-- [DeepSeek Harness (dsh)](https://deepseek.com/harness): DeepSeek's MIT-licensed "everything is a plugin" agent harness — a coding agent out of the box, run as a local Web UI or desktop app, with DeepSeek, other providers or local models.
-- [Devin Desktop (formerly Windsurf)](https://devin.ai/desktop): Cognition's AI-native IDE — the product formerly called Windsurf (and before that, Codeium), now built around the Devin Local agent.
-- [GitHub Copilot](https://github.com/features/copilot): GitHub's native AI coding assistant with chat, autocomplete, and agent mode across major IDEs.
-- [goose](https://goose-docs.ai): Apache-2.0 local AI agent (desktop app, CLI and API) started by Block and now part of the Linux Foundation's Agentic AI Foundation — 15+ providers, local models and MCP extensions.
-- [Grok Build (formerly Cursor)](https://grok.com/build): The AI code editor known as Cursor until 2026-11-30 — desktop app with an Agents Window and an IDE, cloud agents, and a terminal companion.
-- [Kilo Code](https://kilo.ai): MIT-licensed coding agent for VS Code, JetBrains and the CLI with 500+ models, BYOK and local models.
-- [Kiro (successor to Amazon Q Developer)](https://kiro.dev): AWS's spec-driven coding agent (IDE, CLI, web) — the replacement for Amazon Q Developer, whose IDE plugins reach end of support on 2027-04-30.
-- [OpenAI Codex CLI](https://learn.chatgpt.com/docs/codex/cli): OpenAI's open-source (Apache 2.0) coding agent that runs locally in your terminal, with IDE extensions and the ChatGPT desktop app on the same harness.
-- [OpenCode](https://opencode.ai): MIT-licensed, provider-agnostic coding agent for the terminal, with a desktop app and a web UI; OpenCode 2 is now the default install.
-- [OpenHands](https://openhands.dev): Self-hosted platform that runs its own coding agent and others, such as Claude Code and Codex, from one canvas.
-- [Orca](https://orca.dev): Open-source desktop app that runs Claude Code, Codex and other agents side by side, each in its own git worktree.
-- [Pi](https://pi.dev): MIT-licensed minimal agent harness for the terminal (Earendil) — 15+ providers, local models, and everything else built as extensions; 1.0 shipped 2026-10-01.
-- [Qoder (incl. Qoder CLI)](https://qoder.com): Alibaba's agentic coding platform — Qoder IDE, a JetBrains plugin and the Qoder CLI terminal agent, with Quest mode, Repo Wiki and bring-your-own-key models.
-- [Qwen Code](https://qwenlm.github.io/qwen-code-docs/): Alibaba's Apache-2.0 coding agent for terminal, editor and desktop — multi-protocol, with any third-party provider or local model.
-- [T3 Code](https://t3.codes): Open-source interface for Claude Code, Codex and other agents on desktop, web and phone.
-- [Warp](https://www.warp.dev): Modern terminal with a built-in coding agent that also hosts the command-line agents you already use.
-- [WorkBuddy Code (formerly CodeBuddy)](https://www.codebuddy.ai): Tencent Cloud's AI coding assistant, called CodeBuddy until December 2026 — IDE, VS Code and JetBrains plugins, and the CodeBuddy Code terminal agent with MCP and custom (incl. local) models.
-- [Zed](https://zed.dev): Fast open-source code editor with its own agent, which also runs Claude, Codex, OpenCode and other agents side by side.
+- [OpenAI Codex CLI](https://learn.chatgpt.com/docs/codex/cli): Best overall right now. On the hardest public test, Terminal-Bench 4.1, it is level with Claude Code at less than half the cost, its sandbox is on by default, and it is where most people who switch are going.
+- [Claude Code](https://claude.com/product/claude-code): The most complete agent, and strongest on the hardest tasks. It runs only Claude models, costs about twice as much per test run as Codex, and its usage limits are what people complain about most.
+- [Pi](https://pi.dev): The cheapest per solved task, with any model you like, and the best loved by its users. It asks no permission before it acts, so run it in a container.
+- [OpenCode](https://opencode.ai): The best open-source agent for switching between models and providers. It allows everything by default and has no sandbox.
+- [Zed](https://zed.dev): The best editor for people who still write code themselves: fast, open source, and any agent runs inside it.
+- [Grok Build (formerly Cursor)](https://grok.com/build): The best editor when the AI does most of the work, with the best tab completion. Costs add up, and some users left after the rename from Cursor.
+- [GitHub Copilot](https://github.com/features/copilot): The best choice inside a company that lives in GitHub. It leads Terminal-Bench 4.1 with Copilot Fusion, yet experienced users rate it lowest of the big ones: try it before you pay for a team.
+- [Orca](https://orca.dev): The best way to run many agents at once if you like the terminal: the widest choice of agents, one git worktree per task.
+- [T3 Code](https://t3.codes): The best way to run many agents if you prefer a clean chat window, on the desktop, the web and your phone.

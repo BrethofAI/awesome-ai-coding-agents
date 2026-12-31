@@ -1,5 +1,7 @@
 name: Grok Build (formerly Cursor)
 slug: cursor
+rank: 6
+verdict: "The best editor when the AI does most of the work, with the best tab completion. Costs add up, and some users left after the rename from Cursor."
 url: https://grok.com/build
 repository: null
 llms_txt: https://docs.grok.com/build/agents-window/llms.txt

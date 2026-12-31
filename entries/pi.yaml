@@ -1,5 +1,7 @@
 name: Pi
 slug: pi
+rank: 3
+verdict: "The cheapest per solved task, with any model you like, and the best loved by its users. It asks no permission before it acts, so run it in a container."
 url: https://pi.dev
 repository: https://github.com/earendil-works/pi
 llms_txt: null

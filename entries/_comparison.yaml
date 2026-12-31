@@ -3,215 +3,95 @@
 # Pricing: which tiers exist only — never prices (they change too often
 # to keep honest here; link the vendor's pricing page instead).
 __meta__: comparison_matrix
-title: "Head-to-head comparison (December 2026)"
+title: Head-to-head comparison (December 2026)
 dimensions:
-  - name: "Pricing tiers (no prices — see each vendor)"
-    values:
-      claude-desktop: "Free (chat only), Pro, Max (5x / 20x), Team, Enterprise — Claude Code and Cowork need Pro or above ([pricing](https://claude.com/pricing))"
-      claude-code: "Pro, Max (5x / 20x), Team, Enterprise (not Free); or Console / API billing; or via a cloud provider ([pricing](https://claude.com/pricing))"
-      cursor: "Free, Plus, Premium, Super, Ultra, Teams, Enterprise (part of the X subscription; older Cursor plans keep working) ([pricing](https://grok.com/pricing))"
-      devin-desktop: "Free, Pro, Max, Teams, Enterprise ([pricing](https://devin.ai/pricing))"
-      github-copilot: "Free, Student, Pro, Pro+, Max, Business, Enterprise (Pro free for eligible teachers / OSS maintainers) ([pricing](https://github.com/features/copilot/plans))"
-      kiro: "Free, Pro, Pro+, Pro Max, Power, Enterprise (Amazon Q Developer: no new signups since 2026-05-15) ([pricing](https://kiro.dev/pricing))"
-      codex-cli: "CLI/IDE included in ChatGPT Plus, Pro, Business, Edu, Enterprise (Free & Go: desktop app only); or API-key billing ([pricing](https://learn.chatgpt.com/docs/pricing))"
-      opencode: "Free (open source); optional [OpenCode Zen](https://opencode.ai/zen) (pay-as-you-go), [Go / Go Plus](https://opencode.ai/go) subscriptions, [Enterprise](https://opencode.ai/enterprise)"
-      kilo-code: "Free & Open Source, Teams, Enterprise; optional Kilo Pass ([pricing](https://kilo.ai/pricing))"
-      qwen-code: "Free (open source); you pay your model provider"
-      amp: "Hobby (free), Individual (Megawatt / Gigawatt), Teams, Enterprise; paid credits at API prices beyond a tier ([pricing](https://ampcode.com/pricing))"
-      goose: "Free (open source); you pay your model provider"
-      pi: "Free (open source); you pay your model provider or use a subscription via `/login`"
-      codebuddy: "Free, Pro, Team (credits) ([pricing](https://www.codebuddy.ai/pricing))"
-      qoder: "Free, Pro, Pro+, Ultra; Teams, Enterprise (credits) ([pricing](https://qoder.com/pricing))"
-      deepseek-harness: "Free (open source); you pay your model provider (DeepSeek API is pay-as-you-go)"
-      antigravity-cli: "Free individual quota, Google AI Pro, Google AI Ultra (AI-credit overages on Pro/Ultra); teams via Gemini Enterprise (Google Cloud) ([pricing](https://antigravity.google/pricing))"
-      zed: "Personal (free), Pro, Business, Student ([pricing](https://zed.dev/pricing))"
-      crush: "Free (you pay your model provider); optional Charm Hyper, by subscription or prepaid"
-  - name: "Open source"
-    values:
-      claude-desktop: "Closed (Anthropic)"
-      claude-code: "Closed — public repo has changelog, plugins and issues only (all rights reserved)"
-      cursor: "Closed"
-      devin-desktop: "Closed (Cognition; VS Code-based)"
-      github-copilot: "Closed (Microsoft)"
-      kiro: "Closed (AWS)"
-      codex-cli: "Apache 2.0 ✅"
-      opencode: "MIT ✅"
-      kilo-code: "MIT ✅"
-      qwen-code: "Apache 2.0 ✅"
-      amp: "Closed (Amp Inc.)"
-      goose: "Apache 2.0 ✅"
-      pi: "MIT ✅"
-      codebuddy: "Closed (Tencent; proprietary CLI licence)"
-      qoder: "Closed (Alibaba)"
-      deepseek-harness: "MIT ✅"
-      antigravity-cli: "Closed (CLI repo is README/changelog only); Python SDK Apache 2.0 but needs a compiled runtime"
-      zed: "GPL-3.0-or-later ✅ (parts Apache 2.0)"
-      crush: "Source-available (FSL-1.1-MIT; MIT after two years)"
-  - name: "Bring your own model"
-    values:
-      claude-desktop: "No — Claude models only (Enterprise can route via Google Cloud's Agent Platform or an LLM gateway)"
-      claude-code: "Claude models only — Anthropic, Amazon Bedrock, Claude Platform on AWS, Google Cloud's Agent Platform, Microsoft Foundry, or an LLM gateway"
-      cursor: "Chat models only, from Premium up — OpenAI, Anthropic, Google, Azure, Bedrock keys; Tab stays on built-in models"
-      devin-desktop: "Model menu + Adaptive router; BYOK not documented in current Devin docs"
-      github-copilot: "Model picker; BYOK for any compatible provider in VS Code, Copilot CLI and the Copilot app"
-      kiro: "Multi-provider menu (Anthropic, OpenAI, open-weight); BYOK not documented"
-      codex-cli: "Yes — custom model providers in config.toml"
-      opencode: "Yes — models.dev provider catalog plus custom providers"
-      kilo-code: "Yes — BYOK, or 500+ models via Kilo"
-      qwen-code: "Yes — OpenAI, Anthropic, Gemini and Qwen APIs; any third-party provider"
-      amp: "Amp picks the models; Model Routing sends them through your own keys, subscriptions (ChatGPT), Bedrock / Google Cloud, OpenRouter or custom URLs"
-      goose: "Yes — 15+ providers, custom OpenAI/Anthropic/Ollama-compatible providers, subscriptions via ACP"
-      pi: "Yes — 15+ providers, custom providers via `models.json` or extensions"
-      codebuddy: "Yes in the CLI — custom OpenAI-format models via models.json"
-      qoder: "Yes — preset providers + OpenAI/Anthropic-compatible endpoints (CLI: individual plans)"
-      deepseek-harness: "Yes — DeepSeek, Anthropic, OpenAI, Kimi, GLM and custom OpenAI/Anthropic-format endpoints"
-      antigravity-cli: "Model menu (Gemini; third-party models on Ultra); CLI accepts your own Gemini API key; no other BYOK"
-      zed: "Yes — own API keys, existing subscriptions, gateways"
-      crush: "Yes — any OpenAI- or Anthropic-compatible API, Bedrock, Vertex AI, OpenRouter"
-  - name: "Local LLM support"
-    values:
-      claude-desktop: "No"
-      claude-code: "No — Anthropic doesn't support routing to non-Claude models"
-      cursor: "No official support — every request, even BYOK, goes through Cursor's backend"
-      devin-desktop: "Not documented"
-      github-copilot: "Yes — VS Code (Ollama extension, offline without a plan) and Copilot CLI (Ollama / vLLM / Foundry Local)"
-      kiro: "Not documented"
-      codex-cli: "Yes — `--oss` with Ollama or LM Studio"
-      opencode: "Yes — Ollama, LM Studio, vLLM (auto-discovered)"
-      kilo-code: "Yes — Ollama, LM Studio"
-      qwen-code: "Yes — Ollama, vLLM"
-      amp: "Not documented (custom OpenAI/Anthropic-compatible URL connections exist; local use not described)"
-      goose: "Yes — Ollama, LM Studio, Docker Model Runner, Ramalama"
-      pi: "Yes — llama.cpp router; Ollama, LM Studio, vLLM, SGLang via `models.json`"
-      codebuddy: "Yes in the CLI — OpenAI-format local endpoints (e.g. Ollama) via models.json"
-      qoder: "Not documented"
-      deepseek-harness: "Yes — via Ollama (`ollama launch dsh`) or custom local endpoints"
-      antigravity-cli: "No in CLI / desktop / IDE (Antigravity SDK only)"
-      zed: "Yes — local or self-hosted endpoints"
-      crush: "Yes — Ollama, llama.cpp, LM Studio (models found automatically)"
-  - name: "Multi-file edits / refactor"
-    values:
-      claude-desktop: "Excellent — Code tab runs Claude Code (parallel sessions, visual diff review)"
-      claude-code: "Excellent — agentic, plans + executes across many files"
-      cursor: "Strong (many agents in parallel)"
-      devin-desktop: "Strong (Devin Local agent, replaced Cascade; same harness as Devin CLI)"
-      github-copilot: "Good (Agent mode in IDEs; Copilot CLI; Copilot app parallel sessions)"
-      kiro: "Spec-driven: requirements → design → tasks, then the agent implements"
-      codex-cli: "Agentic, sandboxed"
-      opencode: "Agentic (`build` agent; `plan` agent that does not edit project files)"
-      kilo-code: "Agentic"
-      qwen-code: "Agentic (subagents, agent teams)"
-      amp: "Agentic — modes plus Search / Oracle / Librarian subagents"
-      goose: "Agentic (Developer extension: shell + file editing)"
-      pi: "Agentic; minimal by design (no built-in sub-agents or plan mode — add via extensions)"
-      codebuddy: "Agentic (sub-agents, agent teams)"
-      qoder: "Agentic — Quest mode, plan and goal modes, subagents"
-      deepseek-harness: "Agentic (Standard mode: file editing, shell, search, planning)"
-      antigravity-cli: "Agentic; subagents, background agents, walkthrough artifacts"
-      zed: "Agentic (parallel agents in git worktrees)"
-      crush: "Agentic"
-  - name: "Codebase awareness"
-    values:
-      claude-desktop: "Code tab: Claude Code reads the repo on demand; chat/Cowork: local folder access + MCP"
-      claude-code: "Reads files on demand, very strong with hooks"
-      cursor: "Local Instant Grep index + Explore subagent (no stored codebase embeddings)"
-      devin-desktop: "RAG-based indexing + Fast Context retrieval"
-      github-copilot: "Indexed for paid users"
-      kiro: "Steering files + specs"
-      codex-cli: "AGENTS.md project instructions"
-      opencode: "AGENTS.md instructions, references to outside directories (V2 dropped LSP diagnostics)"
-      kilo-code: "Opt-in Codebase Indexing (semantic search with embeddings)"
-      qwen-code: "LSP integration, auto-memory"
-      amp: "Search subagent, AGENTS.md, Librarian for external code"
-      goose: "`.goosehints` / AGENTS.md; code analysis in the Developer extension"
-      pi: "AGENTS.md / SYSTEM.md, skills; context controlled via extensions"
-      codebuddy: "Cross-file understanding; memory; large-codebase / monorepo guidance"
-      qoder: "Repo Wiki, knowledge base, memory, AGENTS.md"
-      deepseek-harness: "LSP navigation subsystem"
-      antigravity-cli: "AGENTS.md / GEMINI.md rules; code search"
-      zed: "Agent tools for text search, file search and diagnostics"
-      crush: "Language servers (LSP) for extra context"
-  - name: "Visual / image input"
-    values:
-      claude-desktop: "Yes — drag in screenshots, PDFs, images for visual debugging"
-      claude-code: "Yes — drag-and-drop, paste (Ctrl+V; Alt+V on Windows) or file path"
-      cursor: "Yes — drag-and-drop or paste images into the prompt"
-      devin-desktop: "Unverified"
-      github-copilot: "Yes — images/PDFs in Copilot CLI with vision models"
-      kiro: "Unverified"
-      codex-cli: "Yes — `--image`"
-      opencode: "Yes — image attachments (PNG, JPEG, GIF, WebP) for image-capable models"
-      kilo-code: "Unverified"
-      qwen-code: "Unverified"
-      amp: "Yes — paste (Ctrl+V) or drag images into the CLI"
-      goose: "Unverified"
-      pi: "Yes — paste or drag into a compatible terminal"
-      codebuddy: "Yes — images for vision models (CLI)"
-      qoder: "Yes — images and PDFs (CLI)"
-      deepseek-harness: "Yes — per-model image input setting"
-      antigravity-cli: "Yes — paste images into the CLI prompt"
-      zed: "Unverified"
-      crush: "Unverified"
-  - name: "IDE coverage"
-    values:
-      claude-desktop: "Editor-agnostic — works alongside any IDE via filesystem MCP; includes Claude Code"
-      claude-code: "Terminal CLI; VS Code + JetBrains; desktop app; web (claude.ai/code); iOS/Android; Slack; GitHub Actions / GitLab CI"
-      cursor: "Desktop app (Agents Window + VS Code-based IDE); terminal TUI; ACP; Cloud Agents on the web"
-      devin-desktop: "Standalone IDE (VS Code-based); Devin CLI; ACP agents; JetBrains via ACP (legacy Windsurf plugins in maintenance mode)"
-      github-copilot: "VS Code, Visual Studio, JetBrains, Eclipse, Xcode, Neovim; Copilot CLI; Copilot app (desktop)"
-      kiro: "Kiro IDE, Kiro CLI, web, iOS, Kiro Crew; ACP editors"
-      codex-cli: "Terminal CLI; VS Code / Cursor / Windsurf extension; Xcode + JetBrains integrations; ChatGPT desktop app (macOS, Windows, Linux preview)"
-      opencode: "Terminal TUI; desktop app; web UI; ACP agent for Zed and other ACP clients (no IDE extension in V2 docs)"
-      kilo-code: "VS Code, JetBrains, CLI, cloud"
-      qwen-code: "Terminal CLI; VS Code (beta), Zed, JetBrains; desktop app"
-      amp: "Terminal CLI; web; macOS / iOS apps; editor connection for VS Code, Cursor, Windsurf, Zed, Neovim"
-      goose: "Desktop app; CLI; API (no IDE plugin documented)"
-      pi: "Terminal TUI; print/JSON, RPC, SDK"
-      codebuddy: "IDE; VS Code + JetBrains plugins; terminal agent; Zed via ACP"
-      qoder: "Qoder IDE (macOS, Windows); JetBrains plugin; Qoder CLI; ACP"
-      deepseek-harness: "Local Web UI; desktop app (macOS, Windows); no IDE plugin"
-      antigravity-cli: "Terminal CLI (`agy`); Antigravity 2.0 desktop; Antigravity IDE; VS Code, Visual Studio, JetBrains, Zed, Xcode extensions"
-      zed: "Is the editor (macOS, Linux, Windows)"
-      crush: "Terminal; Zed and JetBrains via ACP"
-  - name: "Privacy posture"
-    values:
-      claude-desktop: "Account-dependent: Free / Pro / Max under Consumer Terms (training if the setting is on); Team / Enterprise / API under Commercial Terms (no training)"
-      claude-code: "Account-dependent: Free / Pro / Max under Consumer Terms (training if the setting is on); Team / Enterprise / API under Commercial Terms (no training, 30-day retention)"
-      cursor: "Privacy Mode: no training, zero-retention agreements with most providers (on by default for Enterprise); own API keys are not covered"
-      devin-desktop: "By default data may be used for training; paid plans can opt out (then Zero Data Retention); Enterprise never trained on without consent; SOC 2 Type II"
-      github-copilot: "Microsoft cloud; enterprise gates; local BYOK possible in VS Code"
-      kiro: "Free and individual (incl. paid social / Builder ID) users: content may be used for service improvement unless opted out; enterprise users (IAM Identity Center / IdP): not used; individual data stored in us-east-1"
-      codex-cli: "OpenAI cloud (ChatGPT or API terms), or fully local with `--oss`"
-      opencode: "You pick the provider; can be fully local"
-      kilo-code: "BYOK or Kilo-routed models; can be fully local"
-      qwen-code: "You pick the provider; can be fully local"
-      amp: "No training unless you opt in (never on Enterprise); minimal data retention with providers; SOC 2 Type II"
-      goose: "Runs locally; code goes to the provider you choose; can be fully local"
-      pi: "You pick the provider; can be fully local"
-      codebuddy: "Unverified — docs state only general measures; CLI README: feedback not used for model training"
-      qoder: "Singapore operator; data stored in US, Singapore, Japan; LLM providers incl. Qwen and Kimi; training policy unverified"
-      deepseek-harness: "Runs locally; code goes to the provider you choose; can be fully local"
-      antigravity-cli: "Individual: interactions used to improve Google products (human review possible; opt-out in Settings); Enterprise: Google Cloud terms"
-      zed: "Prompts and code not kept by default; no-training commitments for hosted models; can be fully local"
-      crush: "You pick the provider; can be fully local"
-  - name: "Best use case"
-    values:
-      claude-desktop: "Architecture / planning sessions, visual debugging, MCP-extended workflows alongside any editor"
-      claude-code: "Power users, big refactors, terminal-first workflows, CI integration"
-      cursor: "Polished AI editor and many agents at once, closed source"
-      devin-desktop: "Cursor alternative, especially alongside Devin cloud agents"
-      github-copilot: "Already on GitHub, want zero friction"
-      kiro: "AWS shops, spec-first teams, Amazon Q Developer migrations"
-      codex-cli: "ChatGPT subscribers; open-source terminal agent with a sandbox"
-      opencode: "Vendor-neutral open-source terminal agent; fully local setups"
-      kilo-code: "One open-source agent across VS Code, JetBrains and terminal"
-      qwen-code: "Qwen-model users; open-source agent with local models"
-      amp: "Multi-model agent with remote orbs and shared team threads"
-      goose: "Open-source local agent with a desktop UI and MCP extensions"
-      pi: "Minimal, hackable harness you extend yourself"
-      codebuddy: "Tencent Cloud / WeChat-ecosystem teams; CLI agent with custom model endpoints"
-      qoder: "Delegated long-running tasks; Qwen-ecosystem teams"
-      deepseek-harness: "DeepSeek users; plugin-built custom harnesses"
-      antigravity-cli: "Free Google terminal agent; former Gemini CLI free / Pro / Ultra users"
-      zed: "Fast open-source editor that runs any agent"
-      crush: "Terminal agent with any model and language-server context"
+- name: Pricing tiers (no prices — see each vendor)
+  values:
+    claude-code: Pro, Max (5x / 20x), Team, Enterprise (not Free); or Console / API billing; or via a cloud provider ([pricing](https://claude.com/pricing))
+    cursor: Free, Plus, Premium, Super, Ultra, Teams, Enterprise (part of the X subscription; older Cursor plans keep working) ([pricing](https://grok.com/pricing))
+    github-copilot: Free, Student, Pro, Pro+, Max, Business, Enterprise (Pro free for eligible teachers / OSS maintainers) ([pricing](https://github.com/features/copilot/plans))
+    codex-cli: 'CLI/IDE included in ChatGPT Plus, Pro, Business, Edu, Enterprise (Free & Go: desktop app only); or API-key billing ([pricing](https://learn.chatgpt.com/docs/pricing))'
+    opencode: Free (open source); optional [OpenCode Zen](https://opencode.ai/zen) (pay-as-you-go), [Go / Go Plus](https://opencode.ai/go) subscriptions, [Enterprise](https://opencode.ai/enterprise)
+    pi: Free (open source); you pay your model provider or use a subscription via `/login`
+    zed: Personal (free), Pro, Business, Student ([pricing](https://zed.dev/pricing))
+- name: Open source
+  values:
+    claude-code: Closed — public repo has changelog, plugins and issues only (all rights reserved)
+    cursor: Closed
+    github-copilot: Closed (Microsoft)
+    codex-cli: Apache 2.0 ✅
+    opencode: MIT ✅
+    pi: MIT ✅
+    zed: GPL-3.0-or-later ✅ (parts Apache 2.0)
+- name: Bring your own model
+  values:
+    claude-code: Claude models only — Anthropic, Amazon Bedrock, Claude Platform on AWS, Google Cloud's Agent Platform, Microsoft Foundry, or an LLM gateway
+    cursor: Chat models only, from Premium up — OpenAI, Anthropic, Google, Azure, Bedrock keys; Tab stays on built-in models
+    github-copilot: Model picker; BYOK for any compatible provider in VS Code, Copilot CLI and the Copilot app
+    codex-cli: Yes — custom model providers in config.toml
+    opencode: Yes — models.dev provider catalog plus custom providers
+    pi: Yes — 15+ providers, custom providers via `models.json` or extensions
+    zed: Yes — own API keys, existing subscriptions, gateways
+- name: Local LLM support
+  values:
+    claude-code: No — Anthropic doesn't support routing to non-Claude models
+    cursor: No official support — every request, even BYOK, goes through Cursor's backend
+    github-copilot: Yes — VS Code (Ollama extension, offline without a plan) and Copilot CLI (Ollama / vLLM / Foundry Local)
+    codex-cli: Yes — `--oss` with Ollama or LM Studio
+    opencode: Yes — Ollama, LM Studio, vLLM (auto-discovered)
+    pi: Yes — llama.cpp router; Ollama, LM Studio, vLLM, SGLang via `models.json`
+    zed: Yes — local or self-hosted endpoints
+- name: Multi-file edits / refactor
+  values:
+    claude-code: Excellent — agentic, plans + executes across many files
+    cursor: Strong (many agents in parallel)
+    github-copilot: Good (Agent mode in IDEs; Copilot CLI; Copilot app parallel sessions)
+    codex-cli: Agentic, sandboxed
+    opencode: Agentic (`build` agent; `plan` agent that does not edit project files)
+    pi: Agentic; minimal by design (no built-in sub-agents or plan mode — add via extensions)
+    zed: Agentic (parallel agents in git worktrees)
+- name: Codebase awareness
+  values:
+    claude-code: Reads files on demand, very strong with hooks
+    cursor: Local Instant Grep index + Explore subagent (no stored codebase embeddings)
+    github-copilot: Indexed for paid users
+    codex-cli: AGENTS.md project instructions
+    opencode: AGENTS.md instructions, references to outside directories (V2 dropped LSP diagnostics)
+    pi: AGENTS.md / SYSTEM.md, skills; context controlled via extensions
+    zed: Agent tools for text search, file search and diagnostics
+- name: Visual / image input
+  values:
+    claude-code: Yes — drag-and-drop, paste (Ctrl+V; Alt+V on Windows) or file path
+    cursor: Yes — drag-and-drop or paste images into the prompt
+    github-copilot: Yes — images/PDFs in Copilot CLI with vision models
+    codex-cli: Yes — `--image`
+    opencode: Yes — image attachments (PNG, JPEG, GIF, WebP) for image-capable models
+    pi: Yes — paste or drag into a compatible terminal
+    zed: Unverified
+- name: IDE coverage
+  values:
+    claude-code: Terminal CLI; VS Code + JetBrains; desktop app; web (claude.ai/code); iOS/Android; Slack; GitHub Actions / GitLab CI
+    cursor: Desktop app (Agents Window + VS Code-based IDE); terminal TUI; ACP; Cloud Agents on the web
+    github-copilot: VS Code, Visual Studio, JetBrains, Eclipse, Xcode, Neovim; Copilot CLI; Copilot app (desktop)
+    codex-cli: Terminal CLI; VS Code / Cursor / Windsurf extension; Xcode + JetBrains integrations; ChatGPT desktop app (macOS, Windows, Linux preview)
+    opencode: Terminal TUI; desktop app; web UI; ACP agent for Zed and other ACP clients (no IDE extension in V2 docs)
+    pi: Terminal TUI; print/JSON, RPC, SDK
+    zed: Is the editor (macOS, Linux, Windows)
+- name: Privacy posture
+  values:
+    claude-code: 'Account-dependent: Free / Pro / Max under Consumer Terms (training if the setting is on); Team / Enterprise / API under Commercial Terms (no training, 30-day retention)'
+    cursor: 'Privacy Mode: no training, zero-retention agreements with most providers (on by default for Enterprise); own API keys are not covered'
+    github-copilot: Microsoft cloud; enterprise gates; local BYOK possible in VS Code
+    codex-cli: OpenAI cloud (ChatGPT or API terms), or fully local with `--oss`
+    opencode: You pick the provider; can be fully local
+    pi: You pick the provider; can be fully local
+    zed: Prompts and code not kept by default; no-training commitments for hosted models; can be fully local
+- name: Best use case
+  values:
+    claude-code: Power users, big refactors, terminal-first workflows, CI integration
+    cursor: Polished AI editor and many agents at once, closed source
+    github-copilot: Already on GitHub, want zero friction
+    codex-cli: ChatGPT subscribers; open-source terminal agent with a sandbox
+    opencode: Vendor-neutral open-source terminal agent; fully local setups
+    pi: Minimal, hackable harness you extend yourself
+    zed: Fast open-source editor that runs any agent

@@ -41,22 +41,14 @@ LLMS_FULL_OUT = REPO_ROOT / "llms-full.txt"
 
 # Decision tree: question → recommended tool slug(s)
 DECISION_TREE = [
-    ("Want a desktop chat app that also runs a coding agent (Claude Code) and MCP?", ["claude-desktop"]),
-    ("Want the same Claude power but in your terminal / CI?", ["claude-code"]),
-    ("Already pay for ChatGPT (Plus or above) and want a terminal agent?", ["codex-cli"]),
-    ("Want a capable terminal agent with a free tier?", ["antigravity-cli"]),
-    ("Want it free + open source?", ["opencode", "kilo-code", "goose", "pi", "zed"]),
-    ("Want a minimal harness you extend yourself (plugins / extensions)?", ["pi", "deepseek-harness"]),
-    ("Need to run 100% locally with your own LLM?", ["opencode", "goose", "pi", "qwen-code", "zed", "crush"]),
-    ("Want frontier models picked for you, remote machines (orbs) and shared team threads?", ["amp"]),
-    ("Already pay for GitHub and want zero setup?", ["github-copilot"]),
-    ("Want a polished IDE replacement (closed-source)?", ["cursor", "devin-desktop", "qoder"]),
-    ("Want a fast open-source editor that can run any agent?", ["zed"]),
-    ("Want to run several agents side by side?", ["orca", "t3-code", "openhands", "warp"]),
-    ("Heavy AWS stack, moving off Amazon Q Developer, or want a spec before code?", ["kiro"]),
-    ("Standardised on Qwen models?", ["qwen-code", "qoder"]),
-    ("Using DeepSeek models?", ["deepseek-harness"]),
-    ("In the Tencent Cloud / WeChat ecosystem?", ["codebuddy"]),
+    ("Want the best one overall?", ["codex-cli"]),
+    ("Work only with Claude models?", ["claude-code"]),
+    ("Want the lowest cost per task, or a small agent you shape yourself?", ["pi"]),
+    ("Switch between models and providers, or run your own local model?", ["opencode", "pi"]),
+    ("Still write most of the code yourself?", ["zed"]),
+    ("Want an editor where the AI does most of the work?", ["cursor"]),
+    ("Is your company on GitHub already?", ["github-copilot"]),
+    ("Want to run several agents at once?", ["orca", "t3-code"]),
 ]
 
 
@@ -73,7 +65,7 @@ def load_entries() -> tuple[list[dict], dict]:
             continue
         data["_source_file"] = yaml_path.name
         entries.append(data)
-    entries.sort(key=lambda x: x.get("name", "").lower())
+    entries.sort(key=lambda x: (x.get("subcategory") == "multi-agent", x.get("rank", 999), x.get("name", "").lower()))
     return entries, comparison
 
 
@@ -96,7 +88,7 @@ def render_matrix(comparison: dict, entries: list[dict]) -> list[str]:
         return []
     out = [f"## {comparison.get('title', 'Comparison matrix')}\n"]
     by_slug = {e["slug"]: e["name"] for e in entries if e.get("subcategory") != "multi-agent"}
-    cols = sorted(by_slug.items(), key=lambda x: x[1].lower())
+    cols = list(by_slug.items())
     col_slugs = [s for s, _ in cols]
     col_headers = [n for _, n in cols]
     header = "| Dimension | " + " | ".join(col_headers) + " |"
@@ -116,6 +108,8 @@ def render_entry_card(entry: dict) -> list[str]:
     out = [f"### {entry['name']} <a name=\"{entry['slug']}\"></a>\n"]
     if entry.get("tagline"):
         out.append(f"_{entry['tagline'].strip()}_\n")
+    if entry.get("verdict"):
+        out.append(f"**{entry['verdict'].strip()}**\n")
     fl = fact_line(FACTS.get(str(entry.get("slug"))))
     if fl:
         out.append(f"<sub>{fl}</sub>\n")
@@ -149,10 +143,10 @@ def render_readme(entries: list[dict], comparison: dict) -> str:
     lines.append("# awesome-ai-coding-agents")
     lines.append("")
     lines.append(
-        "> Honest comparison of AI coding assistants in December 2026. "
-        "What each one does well, what it does badly, which to pick "
-        "for your situation. No sponsored placements, no affiliate "
-        "links, no paid rankings."
+        "> The best AI coding agents at the end of December 2026, best first: "
+        "what each one wins at and what it costs you. This changes fast, so "
+        "the order has a date. No sponsored placements, no affiliate links, "
+        "no paid rankings."
     )
     lines.append("")
     lines.append(
@@ -213,14 +207,14 @@ def render_llms_txt(entries: list[dict]) -> str:
     out = [
         "# awesome-ai-coding-agents",
         "",
-        "> Curated comparison of AI coding assistants. Source:",
+        "> The best AI coding agents, best first. Source:",
         "> https://github.com/BrethofAI/awesome-ai-coding-agents",
         "",
         "## Tools",
         "",
     ]
     for e in entries:
-        out.append(f"- [{e['name']}]({e['url']}): {e.get('tagline','').strip()}")
+        out.append(f"- [{e['name']}]({e['url']}): {e.get('verdict') or e.get('tagline','').strip()}")
     out.append("")
     return "\n".join(out)
 

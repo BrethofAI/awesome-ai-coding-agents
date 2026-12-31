@@ -1,5 +1,7 @@
 name: Claude Code
 slug: claude-code
+rank: 2
+verdict: "The most complete agent, and strongest on the hardest tasks. It runs only Claude models, costs about twice as much per test run as Codex, and its usage limits are what people complain about most."
 url: https://claude.com/product/claude-code
 repository: null
 llms_txt: https://code.claude.com/docs/llms.txt

@@ -1,5 +1,7 @@
 name: Zed
 slug: zed
+rank: 5
+verdict: "The best editor for people who still write code themselves: fast, open source, and any agent runs inside it."
 url: https://zed.dev
 repository: https://github.com/zed-industries/zed
 llms_txt: https://zed.dev/docs/llms.txt

@@ -1,5 +1,7 @@
 name: T3 Code
 slug: t3-code
+rank: 2
+verdict: "The best way to run many agents if you prefer a clean chat window, on the desktop, the web and your phone."
 url: https://t3.codes
 repository: https://github.com/pingdotgg/t3code
 llms_txt: null
