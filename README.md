@@ -298,7 +298,7 @@ MIT after two years.
 
 _DeepSeek's MIT-licensed "everything is a plugin" agent harness — a coding agent out of the box, run as a local Web UI or desktop app, with DeepSeek, other providers or local models._
 
-<sub>★ 291.6k · last push 2026-12-05</sub>
+<sub>★ 301.2k · last push 2026-12-26</sub>
 
 **Site:** [https://deepseek.com/harness](https://deepseek.com/harness) · **Repo:** [https://github.com/deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) · **License:** open-source · **Deployment:** local
 
@@ -438,7 +438,7 @@ external traffic.
 
 _Apache-2.0 local AI agent (desktop app, CLI and API) started by Block and now part of the Linux Foundation's Agentic AI Foundation — 15+ providers, local models and MCP extensions._
 
-<sub>★ 57.4k · v1.62.0 (2026-12-04)</sub>
+<sub>★ 58.3k · v1.64.0 (2026-12-17)</sub>
 
 **Site:** [https://goose-docs.ai](https://goose-docs.ai) · **Repo:** [https://github.com/aaif-goose/goose](https://github.com/aaif-goose/goose) · **License:** open-source · **Deployment:** local
 
@@ -522,7 +522,7 @@ only; Tab completion stays on the built-in models.
 
 _MIT-licensed coding agent for VS Code, JetBrains and the CLI with 500+ models, BYOK and local models._
 
-<sub>★ 28.2k · v7.8.40 (2026-11-27)</sub>
+<sub>★ 28.4k · v7.11.3 (2026-12-23)</sub>
 
 **Site:** [https://kilo.ai](https://kilo.ai) · **Repo:** [https://github.com/Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) · **License:** open-source · **Deployment:** local
 
@@ -608,7 +608,7 @@ product source is not hosted there.
 
 _OpenAI's open-source (Apache 2.0) coding agent that runs locally in your terminal, with IDE extensions and the ChatGPT desktop app on the same harness._
 
-<sub>★ 137.5k · rust-v0.174.0 (2026-12-04)</sub>
+<sub>★ 140.3k · rust-v0.180.0 (2026-12-23)</sub>
 
 **Site:** [https://learn.chatgpt.com/docs/codex/cli](https://learn.chatgpt.com/docs/codex/cli) · **Repo:** [https://github.com/openai/codex](https://github.com/openai/codex) · **License:** open-source · **Deployment:** cli
 
@@ -651,7 +651,7 @@ instructions and a configurable sandbox, and accepts image attachments
 
 _MIT-licensed, provider-agnostic coding agent for the terminal, with a desktop app and a web UI; OpenCode 2 is now the default install._
 
-<sub>★ 231.4k · v2.4.5 (2026-12-04)</sub>
+<sub>★ 236.9k · v2.6.7 (2026-12-22)</sub>
 
 **Site:** [https://opencode.ai](https://opencode.ai) · **Repo:** [https://github.com/anomalyco/opencode](https://github.com/anomalyco/opencode) · **License:** open-source · **Deployment:** cli
 
@@ -711,7 +711,7 @@ servers, skills, plugins and image attachments.
 
 _MIT-licensed minimal agent harness for the terminal (Earendil) — 15+ providers, local models, and everything else built as extensions; 1.0 shipped 2026-10-01._
 
-<sub>★ 125.9k · v1.8.0 (2026-12-03)</sub>
+<sub>★ 130k · v1.12.0 (2026-12-25)</sub>
 
 **Site:** [https://pi.dev](https://pi.dev) · **Repo:** [https://github.com/earendil-works/pi](https://github.com/earendil-works/pi) · **License:** open-source · **Deployment:** cli
 
@@ -795,7 +795,7 @@ plans. The free Pro trial is not available on virtual machines.
 
 _Alibaba's Apache-2.0 coding agent for terminal, editor and desktop — multi-protocol, with any third-party provider or local model._
 
-<sub>★ 31.2k · v0.29.5 (2026-12-06)</sub>
+<sub>★ 31.6k · v0.32.0 (2026-12-26)</sub>
 
 **Site:** [https://qwenlm.github.io/qwen-code-docs/](https://qwenlm.github.io/qwen-code-docs/) · **Repo:** [https://github.com/QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) · **License:** open-source · **Deployment:** cli
 
