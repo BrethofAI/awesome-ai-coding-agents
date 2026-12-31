@@ -1,69 +1,57 @@
-name: Cursor
+name: Grok Build (formerly Cursor)
 slug: cursor
-url: https://cursor.com
+url: https://grok.com/build
 repository: null
-llms_txt: https://cursor.com/docs/llms.txt
+llms_txt: https://docs.grok.com/build/agents-window/llms.txt
 llms_full_txt: null
 llms_txt_status: published
 
 category: coding-agents
 subcategory: ai-native-ide
 
-tagline: AI-first fork of VS Code with deep LLM integration, agent mode, and codebase-aware context.
+tagline: The AI code editor known as Cursor until 2026-11-30 — desktop app with an Agents Window and an IDE, cloud agents, and a terminal companion.
 
 description: |
-  Cursor is a commercial fork of VS Code that puts AI coding assistance at
-  the center of the editor rather than as an extension. It ships chat,
-  inline edits, multi-file rewrites, autocomplete, an agent mode for
-  autonomous task execution, and codebase-wide context retrieval out of the
-  box — running Cursor's own models (Composer 2.5, Grok 4.7) alongside
-  OpenAI, Anthropic and Google models.
+  Cursor became Grok Build on 2026-11-30. SpaceX completed its acquisition
+  of Cursor in August 2026, and the coding products of both teams now carry
+  one name: Cursor is the Grok Build desktop app, and the Grok Build TUI
+  (`grok`) is its terminal companion, now running on Cursor's agent harness.
+  The announcement says the core app is unchanged: "the IDE, your agent
+  sessions, and third-party models all work as they did before".
 
-  Cursor differentiates on UX polish: @-mentions to reference files and
-  symbols, diff-style inline edits, a native command palette for AI
-  actions, and proprietary context-selection heuristics. Codebase search
-  uses a local Instant Grep index and an Explore subagent; Cursor "does not
-  store embeddings of your codebase for search". Its Agent (formerly
-  "Composer"; Composer is now Cursor's in-house model) can execute
-  multi-step refactors across many files with user approval gates.
+  The desktop app has two faces. The Agents Window is built for running many
+  agents in parallel and was rewritten for this release (open beta); it no
+  longer sits on the IDE's VS Code internals. The editor is the VS Code-based
+  IDE with inline edits, Tab autocomplete and an agent that works across
+  files. Cloud Agents run in isolated virtual machines, agents can work over
+  SSH, and Projects let several people and their agents share one context.
 
-  It's closed-source and subscription-based. Plans are Hobby (free),
-  Individual (Pro / Pro+ / Ultra), Teams (Standard / Premium seats),
-  Enterprise, plus a Start plan (India only); paid plans include MCPs,
-  skills, hooks and cloud agents. A terminal agent, Cursor CLI (`agent`),
-  ships alongside the editor, together with an Agents Window, Cloud Agents
-  (web / iOS) and JetBrains support via ACP. Bring-your-own API keys
-  (OpenAI, Anthropic, Google, Azure, AWS Bedrock) work for chat models
-  only — per Cursor's docs, Tab completion stays on Cursor's built-in
-  models.
-
-  Ownership changed in 2026: "Cursor has officially been acquired by SpaceX"
-  (Cursor blog, 2026-08-14), completing a process that began with a SpaceXAI
-  model-training partnership in April. The product keeps its name. Cursor
-  also acquired Continue in mid-2026 (see that entry).
+  It is closed source. Plans are Free, Plus, Premium, Super, Ultra, Teams and
+  Enterprise, sold as part of the X subscription; older Cursor plans keep
+  working. The included usage covers its own models (Grok and Composer).
+  Third-party models such as Claude and Gemini start at Premium and are paid
+  on top from prepaid credit, and Plus takes no API keys of your own. Your own
+  keys (OpenAI, Anthropic, Google, Azure, AWS Bedrock) work for chat models
+  only; Tab completion stays on the built-in models.
 
 features:
-  - VS Code fork with preserved extension compatibility
-  - Chat with @-file, @-symbol, @-web context references
-  - Inline edit with diff-preview before applying
-  - Agent mode for multi-step autonomous refactors
-  - Codebase search via a local Instant Grep index and an Explore subagent
-  - Tab autocomplete (runs on Cursor's built-in models)
-  - Cursor models (Composer, Grok) plus OpenAI, Anthropic and Google models
-  - Cursor CLI (`agent`) for terminal use
-  - Agents Window, Cloud Agents (web / iOS) and JetBrains via ACP
-  - MCP support
+  - Agents Window for many agents in parallel, plus a VS Code-based IDE
+  - Cloud Agents, automations and agents over SSH
+  - Shared team Projects, code review with Bugbot
+  - Tab autocomplete on built-in models
+  - Grok and Composer models included; Claude, Gemini and others from Premium up, paid separately
+  - Terminal companion (`grok`), interactive, headless or over ACP
+  - MCP servers, skills, hooks, plugins
 
 use_cases:
-  - Professional developers who want maximum AI integration
-  - Teams that want a consistent IDE across members with built-in AI
-  - Large refactors that benefit from multi-file agent coordination
-  - Developers migrating from pure VS Code who want more AI than extensions provide
+  - Developers who want a polished AI editor and accept closed source
+  - Teams that run many agents and review what comes back
+  - People moving from VS Code who want more AI than extensions provide
 
 license: commercial
 deployment: local
 platforms: [linux, macos, windows]
-tags: [coding-agent, cursor, ide, vscode-fork, agent-mode, commercial]
-maintainer: Cursor (Anysphere; acquired by SpaceX, 2026-08-14)
+tags: [coding-agent, cursor, grok-build, ide, vscode-fork, agent-mode, commercial]
+maintainer: SpaceXSI (Cursor was acquired by SpaceX in August 2026)
 added: 2026-04-24
-verified: '2026-10-05'
+verified: '2026-12-31'

@@ -1,0 +1,35 @@
+name: Warp
+slug: warp
+url: https://www.warp.dev
+repository: https://github.com/warpdotdev/warp
+llms_txt: https://docs.warp.dev/llms.txt
+llms_txt_status: published
+
+category: coding-agents
+subcategory: multi-agent
+
+tagline: Modern terminal with a built-in coding agent that also hosts the command-line agents you already use.
+
+description: |
+  Warp is a terminal first: you type normal shell commands in it, and hand a
+  task to an agent when you want to. It has an agent of its own and also runs
+  other command-line agents.
+
+  The client is open source under AGPL-3.0, with its user-interface libraries
+  under MIT.
+
+features:
+  - Full terminal with a built-in agent
+  - Runs other command-line agents
+  - Client under AGPL-3.0
+
+use_cases:
+  - Developers who live in the terminal and want agents in the same window
+
+license: open-source
+deployment: local
+platforms: [linux, macos, windows]
+tags: [multi-agent, terminal, open-source]
+maintainer: Warp
+added: '2026-12-31'
+verified: '2026-12-31'

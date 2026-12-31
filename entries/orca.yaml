@@ -1,0 +1,42 @@
+name: Orca
+slug: orca
+url: https://orca.dev
+repository: https://github.com/stablyai/orca
+llms_txt: null
+llms_txt_status: missing
+
+category: coding-agents
+subcategory: multi-agent
+
+tagline: Open-source desktop app that runs Claude Code, Codex and other agents side by side, each in its own git worktree.
+
+description: |
+  Orca does not bring a model of its own. It runs the agents you already
+  have, among them Claude Code, Codex, Cursor CLI and Antigravity, with your
+  own subscriptions. Every task gets its own git worktree and agent session,
+  so several can work on one repository without getting in each other's way.
+
+  Around that it has a file editor, a diff viewer with line comments, a
+  browser per worktree, scheduled automations and bots that take work from
+  Slack, Linear or GitHub. It works with remote machines over SSH and has a
+  mobile companion. MIT-licensed. It sends anonymous telemetry, which you can
+  turn off.
+
+features:
+  - Many agents in parallel, one git worktree each
+  - Diff viewer with comments that go back to the agent
+  - Remote machines over SSH, or as an Orca server
+  - Bots from Slack, Linear and GitHub; scheduled automations
+  - Mobile companion app
+
+use_cases:
+  - Giving one task to three agents and keeping the best result
+  - Working on many branches at once with subscriptions you already pay
+
+license: open-source
+deployment: local
+platforms: [linux, macos, windows]
+tags: [multi-agent, orchestration, worktrees, desktop, open-source]
+maintainer: Stably AI
+added: '2026-12-31'
+verified: '2026-12-31'

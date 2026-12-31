@@ -1,0 +1,36 @@
+name: T3 Code
+slug: t3-code
+url: https://t3.codes
+repository: https://github.com/pingdotgg/t3code
+llms_txt: null
+llms_txt_status: missing
+
+category: coding-agents
+subcategory: multi-agent
+
+tagline: Open-source interface for Claude Code, Codex and other agents on desktop, web and phone.
+
+description: |
+  T3 Code is a graphical front end for coding agents you already use. It
+  drives Claude Code, Codex and others with your own subscription or API
+  key, and adds no model of its own.
+
+  It runs as a desktop app on macOS, Windows and Linux, in the browser and on
+  iOS and Android; `npx t3@latest` starts it without installing. MIT-licensed.
+
+features:
+  - Desktop, web, iOS and Android
+  - Uses your own agent subscription or API key
+  - Starts with `npx t3@latest`
+
+use_cases:
+  - A calm graphical interface instead of the terminal
+  - Following agents from your phone
+
+license: open-source
+deployment: local
+platforms: [linux, macos, windows, web, ios, android]
+tags: [multi-agent, gui, desktop, mobile, open-source]
+maintainer: Ping (pingdotgg)
+added: '2026-12-31'
+verified: '2026-12-31'

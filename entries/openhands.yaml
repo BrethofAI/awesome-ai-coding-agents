@@ -1,0 +1,37 @@
+name: OpenHands
+slug: openhands
+url: https://openhands.dev
+repository: https://github.com/OpenHands/OpenHands
+llms_txt: https://docs.openhands.dev/llms.txt
+llms_txt_status: published
+
+category: coding-agents
+subcategory: multi-agent
+
+tagline: Self-hosted platform that runs its own coding agent and others, such as Claude Code and Codex, from one canvas.
+
+description: |
+  OpenHands started as an open-source coding agent and is now also a place to
+  run others. Its Agent Canvas runs the OpenHands agent next to Claude Code,
+  Codex, Gemini, Pi, OpenCode or any agent that speaks ACP. You host it
+  yourself, with `npm install -g @openhands/agent-canvas` or Docker.
+
+  The code is MIT-licensed; Teams and Enterprise are paid plans. OpenHands
+  joined micro1 in December 2026 and says the open-source project continues.
+
+features:
+  - Own agent plus Claude Code, Codex, Gemini, Pi, OpenCode and any ACP agent
+  - Self-hosted through npm or Docker
+  - Open Source, Teams and Enterprise plans
+
+use_cases:
+  - Teams that want agents on their own servers
+  - Comparing agents on the same work
+
+license: open-source
+deployment: self-hosted
+platforms: [linux, macos, windows]
+tags: [multi-agent, self-hosted, acp, open-source]
+maintainer: OpenHands (part of micro1)
+added: '2026-12-31'
+verified: '2026-12-31'

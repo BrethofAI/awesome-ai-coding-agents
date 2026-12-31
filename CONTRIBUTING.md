@@ -1,21 +1,26 @@
 # Contributing
 
-Thanks for wanting to help. This list curates AI tools for human and
-agent discovery. Every well-described entry helps that mission.
+A tool is here because we would tell a friend to look at it, and for no
+other reason. We leave out what is merely fine, and we take out what has been
+overtaken. Nobody can pay for a place.
 
-## Adding an entry
+## Suggest a tool
 
-1. Fork this repo.
-2. Add a YAML file under `entries/` named after the tool's slug
-   (e.g. `entries/my-tool.yaml`).
-3. Open a pull request. CI reports what it finds, but a wrong
-   `llms_txt_status` won't block the merge — see below.
+You use something great that is missing? Open an issue with its link and tell
+us what makes it a must-see. Corrections to an existing entry are welcome as
+an issue or a pull request.
+
+**You made the tool?** This list is our own choice, so we don't take
+submissions from makers here. Your place is with our two sister projects,
+which are open to every working product: add it to
+[The Global Almanac](https://theglobalalmanac.com/), the catalog, and
+launch it on [Debut Week](https://debutweek.com/submit/), where new software
+starts every Monday.
 
 ## `llms_txt_status` is maintained automatically
 
 That field is a *derived fact* about a live URL, not an editorial decision, so
-a daily job (`scripts/validate.py --heal`) keeps it honest. Put your best guess
-in your PR; if it's wrong, CI corrects it within a few days. Hand-editing a
+a daily job (`scripts/validate.py --heal`) keeps it honest. Hand-editing a
 status to override the checker will just be reverted — fix the URL instead.
 
 The check sniffs the response body, not only the status code: many docs sites
@@ -35,14 +40,11 @@ See an existing entry under `entries/` as a template. Required fields:
 - `deployment` (local / self-hosted / saas / library / cli)
 - `added` (YYYY-MM-DD)
 
-## What we accept
+## What we list
 
-- Tools in production or active development
-- Both open-source and commercial tools
-- New or small projects — we don't turn a tool away for being young or
-  little-known; listings are labelled honestly, and our weekly check
-  removes anything that stops working
-- Tools with public documentation we can verify
+- The best of its kind, in active development or clearly finished
+- Open-source and commercial tools alike
+- Only what public documentation lets us verify
 
 ## What we don't accept
 

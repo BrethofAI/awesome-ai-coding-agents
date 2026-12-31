@@ -1,4 +1,4 @@
-name: CodeBuddy (Tencent Cloud)
+name: WorkBuddy Code (formerly CodeBuddy)
 slug: codebuddy
 url: https://www.codebuddy.ai
 repository: null
@@ -8,9 +8,13 @@ llms_txt_status: missing
 category: coding-agents
 subcategory: ai-native-ide
 
-tagline: Tencent Cloud's AI coding assistant — CodeBuddy IDE, VS Code and JetBrains plugins, and the CodeBuddy Code terminal agent with MCP and custom (incl. local) models.
+tagline: Tencent Cloud's AI coding assistant, called CodeBuddy until December 2026 — IDE, VS Code and JetBrains plugins, and the CodeBuddy Code terminal agent with MCP and custom (incl. local) models.
 
 description: |
+  CodeBuddy was renamed WorkBuddy Code in December 2026: "Same Product, Same
+  Account — Just A New Name". Its documentation and commands still use the
+  old name, and so does the text below.
+
   CodeBuddy is Tencent Cloud's coding assistant ("Tencent Cloud Code
   Assistant"), with a China site at codebuddy.cn / copilot.tencent.com and an
   international site at codebuddy.ai. It comes in three forms: CodeBuddy IDE
@@ -44,7 +48,7 @@ use_cases:
 license: commercial
 deployment: local
 platforms: [linux, macos, windows]
-tags: [coding-agent, cli, ide, tencent, codebuddy, mcp, commercial]
+tags: [coding-agent, cli, ide, tencent, codebuddy, workbuddy, mcp, commercial]
 maintainer: Tencent Cloud
 added: '2026-10-05'
-verified: '2026-10-05'
+verified: '2026-12-31'

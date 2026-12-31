@@ -1,0 +1,49 @@
+name: Zed
+slug: zed
+url: https://zed.dev
+repository: https://github.com/zed-industries/zed
+llms_txt: https://zed.dev/docs/llms.txt
+llms_txt_status: published
+
+category: coding-agents
+subcategory: ai-native-ide
+
+tagline: Fast open-source code editor with its own agent, which also runs Claude, Codex, OpenCode and other agents side by side.
+
+description: |
+  Zed is a native code editor for macOS, Linux and Windows, released under
+  GPL-3.0-or-later with parts under Apache 2.0. It has its own Zed Agent and
+  is home to the Agent Client Protocol (ACP), through which other agents,
+  among them Claude, Codex, OpenCode, Copilot and Pi, run inside the editor.
+  Any command-line agent can also run in a terminal thread.
+
+  You choose where the model comes from: models hosted by Zed, your own API
+  key, an existing subscription, a gateway or a local model. Several agents
+  can work in parallel, each in its own git worktree. The agent supports MCP
+  servers and skills, and tool permissions decide what it may do by itself.
+
+  Personal is free and works with your own keys or external agents. Pro and
+  Business add models hosted by Zed. Edit predictions come from Zeta, Zed's
+  own open-source model, or from another provider. Zed says it does not keep
+  prompts or code context by default.
+
+features:
+  - Native editor (macOS, Linux, Windows), GPL-3.0-or-later
+  - Zed Agent plus external agents over ACP and in terminal threads
+  - Hosted models, own API keys, existing subscriptions, gateways, local models
+  - Parallel agents in separate git worktrees
+  - Edit predictions with Zeta or another provider
+  - MCP servers, skills, agent profiles, tool permissions
+
+use_cases:
+  - Developers who want an open-source editor instead of a VS Code fork
+  - Using several agents from one editor
+  - Editing with a local model
+
+license: open-source
+deployment: local
+platforms: [linux, macos, windows]
+tags: [coding-agent, ide, editor, zed, acp, open-source, mcp, local-llm, byom]
+maintainer: Zed Industries
+added: '2026-12-31'
+verified: '2026-12-31'

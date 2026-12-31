@@ -45,20 +45,18 @@ DECISION_TREE = [
     ("Want the same Claude power but in your terminal / CI?", ["claude-code"]),
     ("Already pay for ChatGPT (Plus or above) and want a terminal agent?", ["codex-cli"]),
     ("Want a capable terminal agent with a free tier?", ["antigravity-cli"]),
-    ("On Google Cloud / Gemini Code Assist Standard or Enterprise and want an open-source terminal agent?", ["gemini-cli"]),
-    ("Want it free + open source?", ["opencode", "cline", "kilo-code", "goose", "pi", "aider"]),
+    ("Want it free + open source?", ["opencode", "kilo-code", "goose", "pi", "zed"]),
     ("Want a minimal harness you extend yourself (plugins / extensions)?", ["pi", "deepseek-harness"]),
-    ("Need to run 100% locally with your own LLM?", ["opencode", "cline", "goose", "pi", "qwen-code", "aider"]),
+    ("Need to run 100% locally with your own LLM?", ["opencode", "goose", "pi", "qwen-code", "zed", "crush"]),
     ("Want frontier models picked for you, remote machines (orbs) and shared team threads?", ["amp"]),
     ("Already pay for GitHub and want zero setup?", ["github-copilot"]),
     ("Want a polished IDE replacement (closed-source)?", ["cursor", "devin-desktop", "qoder"]),
-    ("Enterprise with a massive monorepo and code-search needs?", ["sourcegraph-cody"]),
+    ("Want a fast open-source editor that can run any agent?", ["zed"]),
+    ("Want to run several agents side by side?", ["orca", "t3-code", "openhands", "warp"]),
     ("Heavy AWS stack, moving off Amazon Q Developer, or want a spec before code?", ["kiro"]),
     ("Standardised on Qwen models?", ["qwen-code", "qoder"]),
     ("Using DeepSeek models?", ["deepseek-harness"]),
-    ("On a MiniMax M Plan / Token Plan?", ["minimax-code"]),
     ("In the Tencent Cloud / WeChat ecosystem?", ["codebuddy"]),
-    ("Want your coding agent to test the app it built (web, Android, iOS)?", ["agent-qa"]),
 ]
 
 
@@ -97,7 +95,7 @@ def render_matrix(comparison: dict, entries: list[dict]) -> list[str]:
     if not comparison:
         return []
     out = [f"## {comparison.get('title', 'Comparison matrix')}\n"]
-    by_slug = {e["slug"]: e["name"] for e in entries if e.get("subcategory") != "testing-qa"}
+    by_slug = {e["slug"]: e["name"] for e in entries if e.get("subcategory") != "multi-agent"}
     cols = sorted(by_slug.items(), key=lambda x: x[1].lower())
     col_slugs = [s for s, _ in cols]
     col_headers = [n for _, n in cols]
@@ -151,7 +149,7 @@ def render_readme(entries: list[dict], comparison: dict) -> str:
     lines.append("# awesome-ai-coding-agents")
     lines.append("")
     lines.append(
-        "> Honest comparison of AI coding assistants in October 2026. "
+        "> Honest comparison of AI coding assistants in December 2026. "
         "What each one does well, what it does badly, which to pick "
         "for your situation. No sponsored placements, no affiliate "
         "links, no paid rankings."
@@ -174,26 +172,37 @@ def render_readme(entries: list[dict], comparison: dict) -> str:
     lines.append("<!-- LIST:START -->")
     lines.append("## Tools\n")
     for e in entries:
-        if e.get("subcategory") == "testing-qa":
+        if e.get("subcategory") == "multi-agent":
             continue
         lines.extend(render_entry_card(e))
         lines.append("---\n")
-    qa = [e for e in entries if e.get("subcategory") == "testing-qa"]
-    if qa:
-        lines.append("## Testing & QA agents\n")
-        lines.append("Tools your coding agent uses to test what it built: they run the real "
-                     "app, decide pass or fail and keep the evidence.\n")
-        for e in qa:
+    multi = [e for e in entries if e.get("subcategory") == "multi-agent"]
+    if multi:
+        lines.append("## Programs that run several agents\n")
+        lines.append("They bring the agents you already use into one window and let several "
+                     "work at once. Not in the matrix above, because the model and most of the "
+                     "behaviour come from the agent you run in them.\n")
+        for e in multi:
             lines.extend(render_entry_card(e))
             lines.append("---\n")
     lines.append("<!-- LIST:END -->\n")
-    lines.append("## Contributing\n")
-    lines.append(
-        "Submit a PR with a YAML entry following the schema in `entries/`. "
-        "Each entry needs verifiable receipts — pricing must link to the "
-        "pricing page, feature claims must be testable. Generic marketing "
-        "copy gets rejected."
-    )
+    lines.append('## Contributing')
+    lines.append('')
+    lines.append('A tool is here because we would tell a friend to look at it, and for no')
+    lines.append('other reason. We leave out what is merely fine, and we take out what has been')
+    lines.append('overtaken. Nobody can pay for a place.')
+    lines.append('')
+    lines.append('**You use something great that is missing?** Open an issue with its link and')
+    lines.append('tell us what makes it a must-see. Mistakes and dead')
+    lines.append('links are welcome as issues too. How entries are written stands in')
+    lines.append('[CONTRIBUTING.md](./CONTRIBUTING.md).')
+    lines.append('')
+    lines.append("**You made the tool?** This list is our own choice, so we don't take")
+    lines.append('submissions from makers here. Your place is with our two sister projects,')
+    lines.append('which are open to every working product: add it to')
+    lines.append('[The Global Almanac](https://theglobalalmanac.com/), the catalog, and')
+    lines.append('launch it on [Debut Week](https://debutweek.com/submit/), where new software')
+    lines.append('starts every Monday.')
     lines.append("")
     lines.append("## License\n")
     lines.append("MIT.")
