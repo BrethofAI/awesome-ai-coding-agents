@@ -42,6 +42,7 @@ LLMS_FULL_OUT = REPO_ROOT / "llms-full.txt"
 # Decision tree: question → recommended tool slug(s)
 DECISION_TREE = [
     ("Want the best one overall?", ["codex-cli"]),
+    ("Want no company able to stop your work?", ["opencode", "pi"]),
     ("Work only with Claude models?", ["claude-code"]),
     ("Want the lowest cost per task, or a small agent you shape yourself?", ["pi"]),
     ("Switch between models and providers, or run your own local model?", ["opencode", "pi"]),
@@ -145,7 +146,8 @@ def render_readme(entries: list[dict], comparison: dict) -> str:
     lines.append(
         "> The best AI coding agents at the end of December 2026, best first: "
         "what each one wins at and what it costs you. This changes fast, so "
-        "the order has a date. No sponsored placements, no affiliate links, "
+        "the order has a date. The model alone doesn't decide it: what a maker "
+        "forbids, and how often its filters stop honest work, count too. No sponsored placements, no affiliate links, "
         "no paid rankings."
     )
     lines.append("")

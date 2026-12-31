@@ -138,6 +138,11 @@ It supports MCP servers, lifecycle hooks, skills, AGENTS.md project
 instructions and a configurable sandbox, and accepts image attachments
 (`--image`).
 
+What to know before you switch: its security filter also stops harmless
+work. The maintainer of core-js was
+[blocked 63 times in one week](https://codex.danielvaughan.com/2026/11/27/codex-cybersecurity-filter-false-positives-seven-day-safety-wall/)
+in November 2026.
+
 Features:
 - Terminal agent (Rust), Apache 2.0
 - Sign in with ChatGPT (Plus through Enterprise) or an API key
@@ -193,6 +198,16 @@ referenced by file path in a session.
 Anthropic publishes both `llms.txt` and `llms-full.txt` for the Claude
 Code documentation at code.claude.com, making it one of the best-indexed
 coding-agent references available to other AI assistants.
+
+Why it lost the first place: its safety filter against copying the
+model's reasoning also hits ordinary coding work. Users have filed more
+than 160 issues about it on Claude Code's own GitHub, and
+[some](https://github.com/anthropics/claude-code/issues/105002) were
+closed as "not planned". In December 2026 Anthropic also
+[blocked its newest Opus from pretraining research](https://explainx.ai/blog/mit-no-claude-license-mitnc-startlux-ant-group-inclusionai-anthropic-what-it-means-december-2026),
+and a few projects answered with a licence, "MIT + No Claude", that shuts
+Anthropic out of their code. That licence does not stop you from using
+Claude Code.
 
 Features:
 - Terminal CLI with native tool use (Bash, Read, Edit, Write, Grep)

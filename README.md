@@ -1,6 +1,6 @@
 # awesome-ai-coding-agents
 
-> The best AI coding agents at the end of December 2026, best first: what each one wins at and what it costs you. This changes fast, so the order has a date. No sponsored placements, no affiliate links, no paid rankings.
+> The best AI coding agents at the end of December 2026, best first: what each one wins at and what it costs you. This changes fast, so the order has a date. The model alone doesn't decide it: what a maker forbids, and how often its filters stop honest work, count too. No sponsored placements, no affiliate links, no paid rankings.
 
 Maintained by [Brethof AI](https://brethof.ai). Companion to [awesome-llms-txt](https://github.com/BrethofAI/awesome-llms-txt) — this list goes deeper on one category.
 
@@ -11,6 +11,7 @@ Maintained by [Brethof AI](https://brethof.ai). Companion to [awesome-llms-txt](
 Pick by what matters to you. (Top to bottom — first match wins.)
 
 - **Want the best one overall?** → **[OpenAI Codex CLI](#codex-cli)**
+- **Want no company able to stop your work?** → **[OpenCode](#opencode)** / **[Pi](#pi)**
 - **Work only with Claude models?** → **[Claude Code](#claude-code)**
 - **Want the lowest cost per task, or a small agent you shape yourself?** → **[Pi](#pi)**
 - **Switch between models and providers, or run your own local model?** → **[OpenCode](#opencode)** / **[Pi](#pi)**
@@ -45,7 +46,7 @@ Pick by what matters to you. (Top to bottom — first match wins.)
 
 _OpenAI's open-source (Apache 2.0) coding agent that runs locally in your terminal, with IDE extensions and the ChatGPT desktop app on the same harness._
 
-**Best overall right now. On the hardest public test, Terminal-Bench 4.1, it is level with Claude Code at less than half the cost, its sandbox is on by default, and it is where most people who switch are going.**
+**First for now. It is level with Claude Code on Terminal-Bench 4.1 at less than half the cost, its sandbox is on by default, and it is where most people who switch are going. Its filters stop honest work too.**
 
 <sub>★ 140.3k · rust-v0.180.0 (2026-12-23)</sub>
 
@@ -71,6 +72,11 @@ It supports MCP servers, lifecycle hooks, skills, AGENTS.md project
 instructions and a configurable sandbox, and accepts image attachments
 (`--image`).
 
+What to know before you switch: its security filter also stops harmless
+work. The maintainer of core-js was
+[blocked 63 times in one week](https://codex.danielvaughan.com/2026/11/27/codex-cybersecurity-filter-false-positives-seven-day-safety-wall/)
+in November 2026.
+
 **Features:**
 - Terminal agent (Rust), Apache 2.0
 - Sign in with ChatGPT (Plus through Enterprise) or an API key
@@ -90,7 +96,7 @@ instructions and a configurable sandbox, and accepts image attachments
 
 _Anthropic's terminal-first agentic coding assistant with deep tool use and codebase awareness._
 
-**The most complete agent, and strongest on the hardest tasks. It runs only Claude models, costs about twice as much per test run as Codex, and its usage limits are what people complain about most.**
+**We don't think any rival has a better model than Opus, and still Claude Code is not first. The reason is its maker: filters that stop ordinary work, and rules that get tighter. It also runs only Claude models and costs about twice as much per test run as Codex.**
 
 **Site:** [https://claude.com/product/claude-code](https://claude.com/product/claude-code) · **License:** commercial · **Deployment:** cli
 
@@ -127,6 +133,16 @@ referenced by file path in a session.
 Anthropic publishes both `llms.txt` and `llms-full.txt` for the Claude
 Code documentation at code.claude.com, making it one of the best-indexed
 coding-agent references available to other AI assistants.
+
+Why it lost the first place: its safety filter against copying the
+model's reasoning also hits ordinary coding work. Users have filed more
+than 160 issues about it on Claude Code's own GitHub, and
+[some](https://github.com/anthropics/claude-code/issues/105002) were
+closed as "not planned". In December 2026 Anthropic also
+[blocked its newest Opus from pretraining research](https://explainx.ai/blog/mit-no-claude-license-mitnc-startlux-ant-group-inclusionai-anthropic-what-it-means-december-2026),
+and a few projects answered with a licence, "MIT + No Claude", that shuts
+Anthropic out of their code. That licence does not stop you from using
+Claude Code.
 
 **Features:**
 - Terminal CLI with native tool use (Bash, Read, Edit, Write, Grep)

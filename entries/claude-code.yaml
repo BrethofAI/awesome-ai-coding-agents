@@ -1,7 +1,7 @@
 name: Claude Code
 slug: claude-code
 rank: 2
-verdict: "The most complete agent, and strongest on the hardest tasks. It runs only Claude models, costs about twice as much per test run as Codex, and its usage limits are what people complain about most."
+verdict: "We don't think any rival has a better model than Opus, and still Claude Code is not first. The reason is its maker: filters that stop ordinary work, and rules that get tighter. It also runs only Claude models and costs about twice as much per test run as Codex."
 url: https://claude.com/product/claude-code
 repository: null
 llms_txt: https://code.claude.com/docs/llms.txt
@@ -47,6 +47,16 @@ description: |
   Anthropic publishes both `llms.txt` and `llms-full.txt` for the Claude
   Code documentation at code.claude.com, making it one of the best-indexed
   coding-agent references available to other AI assistants.
+
+  Why it lost the first place: its safety filter against copying the
+  model's reasoning also hits ordinary coding work. Users have filed more
+  than 160 issues about it on Claude Code's own GitHub, and
+  [some](https://github.com/anthropics/claude-code/issues/105002) were
+  closed as "not planned". In December 2026 Anthropic also
+  [blocked its newest Opus from pretraining research](https://explainx.ai/blog/mit-no-claude-license-mitnc-startlux-ant-group-inclusionai-anthropic-what-it-means-december-2026),
+  and a few projects answered with a licence, "MIT + No Claude", that shuts
+  Anthropic out of their code. That licence does not stop you from using
+  Claude Code.
 
 features:
   - Terminal CLI with native tool use (Bash, Read, Edit, Write, Grep)
