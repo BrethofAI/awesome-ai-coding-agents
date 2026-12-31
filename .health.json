@@ -2,63 +2,7 @@
  "schema": 1,
  "_comment": "Machine state for scripts/validate.py. Consecutive-outcome streaks per entry, capped at their thresholds and carrying no timestamps, so this file only changes when a URL's real state changes. Do not hand-edit.",
  "entries": {
-  "agent-qa": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "aider": {
-   "ok_streak": 0,
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   }
-  },
-  "amp": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "antigravity-cli": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "atlarix": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
   "claude-code": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "claude-desktop": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "cline": {
    "ok_streak": 2,
    "fail_streak": 0,
    "last": {
@@ -74,39 +18,7 @@
     "code": 200
    }
   },
-  "continue-dev": {
-   "ok_streak": 0,
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   }
-  },
   "cursor": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "deepseek-harness": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "devin-desktop": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "gemini-cli": {
    "ok_streak": 2,
    "fail_streak": 0,
    "last": {
@@ -122,54 +34,6 @@
     "code": 200
    }
   },
-  "goose": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "kilo-code": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "kiro": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "minimax-code": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "mixdog": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "open-interpreter": {
-   "ok_streak": 0,
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   }
-  },
   "opencode": {
    "ok_streak": 2,
    "fail_streak": 0,
@@ -178,56 +42,8 @@
     "code": 200
    }
   },
-  "orbi": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "qoder": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "qwen-code": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "reliant": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "sourcegraph-cody": {
-   "ok_streak": 0,
-   "fail_streak": 3,
-   "last": {
-    "state": "gone",
-    "code": 404
-   }
-  },
-  "tale": {
-   "ok_streak": 2,
-   "fail_streak": 0,
-   "last": {
-    "state": "ok",
-    "code": 200
-   }
-  },
-  "yylo": {
-   "ok_streak": 2,
+  "zed": {
+   "ok_streak": 1,
    "fail_streak": 0,
    "last": {
     "state": "ok",
