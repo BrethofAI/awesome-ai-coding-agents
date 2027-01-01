@@ -1,0 +1,35 @@
+name: Pitstop for Claude Code
+slug: pitstop
+url: https://jackpas23.github.io/pitstop/
+repository: https://github.com/jackpas23/pitstop
+llms_txt: https://jackpas23.github.io/pitstop/llms.txt
+llms_txt_status: published
+category: coding-agents
+subcategory: agent-tooling
+tagline: Resume a long Claude Code task from a local checkpoint or run a checklist in fresh sessions.
+description: |
+  Pitstop uses tmux to run Claude Code across context windows. The
+  `pitstop focus` command saves a goal, facts, corrections and a next
+  action when Claude reports a milestone. A fresh session receives a
+  bounded brief and can read older evidence from the working files.
+
+  For independent jobs, Pitstop can start a separate session for each item
+  and keep its result on disk. The optional Claude Code plugin handles
+  interactive handoffs. Running model tasks requires a Claude account.
+
+  [Setup](https://github.com/jackpas23/pitstop/blob/main/docs/install.md) ·
+  [Checkpoint contents and limits](https://github.com/jackpas23/pitstop/blob/main/docs/focus.md)
+features:
+  - Local milestone checkpoints and explicit resume commands
+  - Independent queue items with separate context windows
+  - Optional Claude Code plugin for manual handoffs in tmux
+use_cases:
+  - Resume an interrupted report from a saved correction
+  - Review unrelated patches independently
+license: open-source
+deployment: cli
+platforms: [linux, macos]
+tags: [claude-code, context-management, tmux, task-queue, python]
+maintainer: jackpas23
+added: 2026-12-18
+verified: '2026-12-18'
