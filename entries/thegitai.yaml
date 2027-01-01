@@ -1,0 +1,75 @@
+name: TheGitAI
+slug: thegitai
+url: https://thegit.ai
+repository: https://github.com/thegitai/thegitai-cli
+llms_txt: https://thegit.ai/llms.txt
+llms_full_txt: https://thegit.ai/llms-full.txt
+llms_txt_status: published
+
+category: coding-agents
+subcategory: ai-native-coding-app
+
+tagline: Multimodal AI coding agent with a CLI and a desktop app (macOS, Windows, Linux) that also works in your signed-in Chrome and uses desktop apps by sight.
+
+description: |
+  TheGitAI is an advanced multimodal AI coding agent you run from the
+  command line ([CLI](https://thegit.ai/docs/cli/overview),
+  `npm i -g @thegitai/cli`) or as a
+  [desktop app](https://thegit.ai/docs/desktop/overview) for macOS, Windows
+  and Linux. Both are the same agent, on the same account and plan. It
+  builds, fixes and ships features end to end, running commands and tests
+  along the way, and reads screenshots, images, PDF, XLSX and DOCX files as
+  task context
+  ([documents, images and web](https://thegit.ai/docs/core-features/documents-images-and-web)).
+
+  Beyond the code,
+  [Browser Control](https://thegit.ai/docs/browser-control/overview)
+  connects the CLI and the desktop app to the Chrome you already use,
+  signed in as you, through an official Chrome extension.
+  [Computer Control](https://thegit.ai/docs/computer-control/overview) uses
+  the apps on your computer by sight, with native mouse and keyboard input,
+  on Linux, macOS and Windows: on your screen or, on Linux and macOS, in a
+  separate background session.
+
+  The [model picker](https://thegit.ai/docs/core-features/models) is a
+  curated shortlist of frontier coding models, switchable mid-session
+  without losing the conversation. It connects
+  [MCP servers](https://thegit.ai/docs/core-features/mcp-servers) and
+  [agent skills](https://thegit.ai/docs/core-features/skills).
+
+  Default mode asks before file edits, shell commands, browser actions and
+  MCP tool calls, and Plan mode is read-only
+  ([approvals](https://thegit.ai/docs/safety/approvals-and-guardrails),
+  [modes](https://thegit.ai/docs/basics/sessions-and-modes)). The agent's
+  edits are journaled, so you can undo one edit, a turn or a file, or
+  restore a checkpoint, without touching your own changes
+  ([undo and restore](https://thegit.ai/docs/core-features/undo-and-restore)).
+
+  There is a free plan and paid plans
+  ([pricing](https://thegit.ai/pricing)). The CLI client's source is
+  published in
+  [thegitai/thegitai-cli](https://github.com/thegitai/thegitai-cli) under its
+  own license; the service is not open source.
+
+features:
+  - CLI (`npm i -g @thegitai/cli`, Node.js 22+) and desktop app for macOS, Windows and Linux, on one account
+  - Browser Control in your signed-in Chrome through the official extension
+  - Computer Control by sight on Linux, macOS and Windows, on screen or (Linux, macOS) in a background session
+  - Reads screenshots, images, PDF, XLSX and DOCX as task context
+  - Curated frontier models, switchable mid-session
+  - MCP servers and agent skills
+  - Approval modes, read-only Plan mode, undo and checkpoint restore
+  - Free plan and paid plans
+
+use_cases:
+  - Building and shipping features end to end from the terminal or a desktop window
+  - Working in signed-in dashboards, cloud consoles and admin panels in your own Chrome
+  - Driving desktop apps that have no CLI or API
+
+license: freemium
+deployment: local
+platforms: [linux, macos, windows]
+tags: [coding-agent, cli, desktop-app, chrome-extension, browser-control, computer-use, multimodal, mcp, skills, freemium]
+maintainer: TheGitAI
+added: '2026-12-09'
+verified: '2026-12-09'
